@@ -5,12 +5,12 @@
     * `areaMap()`
     * `areaForEach()`
     * rename `reduceArea()` to `areaReduce()`
-* website
-* jsdoc
+* setting up a website or improve existing site on GitHub Pages
+* JSDoc
     * evaluate tutorial functionality of jsdoc
     * evaluate [jsdoc-webpack-plugin](https://www.npmjs.com/package/jsdoc-webpack-plugin)
     * integrate code coverage
-    * remove from version control -> host it on website instead
+    * remove docs from version control -> host it on website instead
 * eternal mode
     * positions outside the grid will be mapped to position within the grid
     * e.g. position `[5,0]` will be mapped to `[0,0]` on a grid with 4 columns (starts from the left)
