@@ -1,9 +1,9 @@
+## v0.10.x
+
+* further area functions
+
 ## Pre-release
 
-* additional area iterators
-    * `areaMap()`
-    * `areaForEach()`
-    * rename `reduceArea()` to `areaReduce()`
 * setting up a website or improve existing site on GitHub Pages
 * JSDoc
     * evaluate [jsdoc-webpack-plugin](https://www.npmjs.com/package/jsdoc-webpack-plugin)
