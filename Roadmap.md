@@ -16,7 +16,7 @@
 * areas: swapping, moving
 * path finding
 * sorting
-* toString()
+* pretty printed grid with toString() for debugging
 * get random cells: from the entire grid or a specific area
 * valueAt(index): support accessing values at an index in addition to a position
 * shifting
