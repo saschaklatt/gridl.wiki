@@ -24,10 +24,13 @@
         * `.area(areaDesc).intersectsWith(otherArea)`
     * removed all former area functions
         * ~~areaFitsAt()~~
+        * ~~getArea()~~
         * ~~getAreaAt()~~
+        * ~~setArea()~~
         * ~~setAreaAt()~~
         * ~~findInArea()~~
         * ~~positionInArea()~~
+        * ~~reduceArea()~~
         * ~~reduceAreaAt()~~
 * Refactored plugin api
     * replaced `gridl.fn` with `gridl.use(key, plugin)`
@@ -35,6 +38,9 @@
     * there's no more internal position inside of gridl
     * removed `goto()`, `walk()`, `position()`
     * removed all functions that were using the internal position
+        * ~~value()~~ -> use `valueAt()` instead
+        * ~~moveAbs()~~ -> use `moveCell()` instead
+        * ~~moveRel()~~ -> use `moveCell()` instead
 * allow importing empty data (no rows and no columns)
 
 ## v0.9.0
