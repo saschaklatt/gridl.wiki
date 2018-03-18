@@ -4,9 +4,6 @@
 
 ## Pre-release
 
-* setting up a website or improve existing site on GitHub Pages
-* JSDoc
-    * evaluate [jsdoc-webpack-plugin](https://www.npmjs.com/package/jsdoc-webpack-plugin)
 * eternal mode
     * positions outside the grid will be mapped to position within the grid
     * e.g. position `[5,0]` will be mapped to `[0,0]` on a grid with 4 columns (starts from the left)
