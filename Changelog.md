@@ -1,3 +1,17 @@
+### v0.11.2
+
+* Documentation updates
+* No changes in functionality
+
+### v0.11.1
+
+* First usable version of the rewrite
+
+### v0.11.0
+
+* Complete rewrite of gridl to provide a functional API
+* v0.11.0 was unpublished from npm because I screwed up the publishing process :/
+
 #### v0.10.3
 
 * new area function
