@@ -11,8 +11,8 @@
 
 * Complete rewrite of gridl to provide a functional API
 * New concept of traversing the grid with so called walkers
-* This version was unpublished from npm because I screwed up the publishing process :/
 * Accompanying documentation website at https://gridl.dev
+* ATTENTION: This version was unpublished from npm because I screwed up the publishing process :/
 
 #### v0.10.3
 
