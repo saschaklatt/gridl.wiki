@@ -1,11 +1,11 @@
-### v0.11.2
+#### v0.11.2
 
 * Documentation updates
 * No changes in functionality
 
-### v0.11.1
+#### v0.11.1
 
-* First usable version of the rewrite
+* First usable version of the rewrite (since v0.11.0 was unpublished)
 
 ### v0.11.0
 
