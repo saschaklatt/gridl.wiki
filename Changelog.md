@@ -10,7 +10,7 @@
 ### v0.11.0
 
 * Complete rewrite of gridl to provide a functional API
-* v0.11.0 was unpublished from npm because I screwed up the publishing process :/
+* This version was unpublished from npm because I screwed up the publishing process :/
 
 #### v0.10.3
 
