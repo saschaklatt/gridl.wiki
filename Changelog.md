@@ -5,7 +5,7 @@
 
 #### v0.11.1
 
-* First usable version of the rewrite (since v0.11.0 was unpublished)
+* First usable version of the rewrite (since v0.11.0 was unpublished from npm)
 
 ### v0.11.0
 
