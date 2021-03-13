@@ -1,3 +1,11 @@
+#### v0.11.3
+
+* added new reducers functions
+    * `everyCell`
+    * `isEmptyGrid`
+    * `noCells`
+    * `someCells`
+
 #### v0.11.2
 
 * Documentation updates
