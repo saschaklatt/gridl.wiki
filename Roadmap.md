@@ -52,7 +52,7 @@
 - Spread the word
     - register at https://openbase.com/
 
-## Considering
+## Considered improvements
 
 - Features
     - Sorting
