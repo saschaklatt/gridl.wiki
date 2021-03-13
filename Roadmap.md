@@ -1,13 +1,11 @@
 ## v0.11.x
 
-- CI/CD
+- add CI/CD pipeline
     - consider using [semantic-release](https://github.com/semantic-release/semantic-release)
     - use github ci or travis or similar
     - build dist
-    - publish to npm
-    - publish to cdn?
     - tag commit
-    - build docs
+    - trigger update docs website
 -  QA
     - review code
     - double check docs for correctness
