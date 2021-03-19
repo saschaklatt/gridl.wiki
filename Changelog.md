@@ -1,3 +1,9 @@
+#### v0.11.4
+
+* added new find functions
+    * `findMax`
+    * `findMin`
+
 #### v0.11.3
 
 * added new reducers functions
