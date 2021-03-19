@@ -21,8 +21,6 @@
         - `findLast(grid, searchValue, walk): GridCell`
         - `firstPosition(grid, searchValue, walk): GridPosition`
         - `lastPosition(grid, searchValue, walk): GridPosition`
-        - `max(comparator: (valueA: T, valueB: T) => number): GridCell`
-        - `min(comparator: (valueA: T, valueB: T) => number): GridCell`
         - `includes(value): boolean`
     - transformers
         - `setCells([pos, value], [pos, value], ...)` set multiple cells at once
