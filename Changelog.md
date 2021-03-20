@@ -1,6 +1,12 @@
 #### v0.11.4
 
 * added new find functions
+    * `includes`
+    * `includesWhere`
+
+#### v0.11.4
+
+* added new find functions
     * `findMax`
     * `findMin`
 
