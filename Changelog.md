@@ -32,7 +32,7 @@
 * Complete rewrite of gridl to provide a functional API
 * New concept of traversing the grid with so called walkers
 * Accompanying documentation website at https://gridl.dev
-* ATTENTION: This version was unpublished from npm because I screwed up the publishing process :/
+* Note: This version was unpublished from npm because I screwed up the publishing process :/ v0.11.1 is the first usable version of the 0.11.x releases
 
 #### v0.10.3
 
