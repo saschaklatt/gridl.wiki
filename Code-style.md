@@ -1,0 +1,4 @@
+-  use eslint rules
+-  don't use prettier as it ruins custom grid formatting
+-  prefer descriptive names over abbriviations (like `findCell()` instead of just `find()`)
+-  name directories and files, functions and variables in camelCase
