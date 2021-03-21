@@ -1,4 +1,4 @@
-#### v0.11.5
+#### v0.11.6
 
 * added new transformer functions
     * `shiftColumn`
