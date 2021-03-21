@@ -31,6 +31,7 @@
     - review code
     - double check docs for correctness
     - add tests for readme/guides examples
+    - add [snyk](https://snyk.io/) + [vulnerabilities badge](https://github.com/dwyl/repo-badges#snyk-proactive-security-vulnerability-detection)
 
 ## Considered improvements
 
@@ -70,7 +71,6 @@
     - add imports to `@example`
     - provide Q&A section
 - Tooling
-    - add [snyk](https://snyk.io/)
     - create index.html that holds links to docs / stats / coverage
     - test bundles, see [Run tests agains compiled bundles](https://stackoverflow.com/questions/51799300/run-tests-against-compiled-bundles)
     - add benchmark/performance tests to detect bottlenecks and inefficient algorithms
