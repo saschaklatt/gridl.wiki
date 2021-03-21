@@ -12,3 +12,5 @@ Steps
 - `git add .`
 - `git commit -m "vX.X.X"`
 - `git push`
+- `git tag vX.X.X`
+- `git push --tags`
