@@ -1,5 +1,11 @@
 #### v0.11.5
 
+* added new transformer functions
+    * `shiftColumn`
+    * `shiftRow`
+
+#### v0.11.5
+
 * added new find functions
     * `includes`
     * `includesWhere`
