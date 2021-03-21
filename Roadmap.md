@@ -1,7 +1,5 @@
 ## v0.11.x
 
-- Docs
-    - add `@since` tag to all functions (check if typedoc supports it)
 - Features
     - option to fill up selected values that are outside the grid with `undefined` cells, so that result dimensions equal the requested dimensions (e.g. in `getSubGrid()`, `crop()`, ...)
     - rotate around an anchor point
