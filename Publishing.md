@@ -9,3 +9,6 @@ Steps
 - `yarn build`
 - `cd dist`
 - `npm publish --tag latest` or if next branch `npm publish --tag next`
+- `git add .`
+- `git commit -m "vX.X.X"`
+- `git push`
