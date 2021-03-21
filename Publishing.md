@@ -1,5 +1,3 @@
-# How to publish to npm
-
 There should be a CI/CD pipeline to handle this, but for now the following steps have to be done manually.
 
 Steps to publish to npm
