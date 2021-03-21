@@ -6,13 +6,13 @@
 
 #### v0.11.5
 
-* added new find functions
+* added new search functions
     * `includes`
     * `includesWhere`
 
 #### v0.11.4
 
-* added new find functions
+* added new search functions
     * `findMax`
     * `findMin`
 
