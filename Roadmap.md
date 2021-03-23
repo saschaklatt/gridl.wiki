@@ -28,7 +28,7 @@
 -  QA
     - review code
     - double check docs for correctness
-    - add tests for readme/guides examples
+    - add tests for code examples
     - add [snyk](https://snyk.io/) + [vulnerabilities badge](https://github.com/dwyl/repo-badges#snyk-proactive-security-vulnerability-detection)
 
 ## Considered improvements
