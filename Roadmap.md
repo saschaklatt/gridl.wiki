@@ -65,9 +65,6 @@
     - find out minimal nodejs version and set it in package.engines
     - encourage contribution (add badge)
     - add examples folder with real examples
-    - provide advanced tutorials
-    - add imports to `@example`
-    - provide Q&A section
 - Tooling
     - create index.html that holds links to docs / stats / coverage
     - test bundles, see [Run tests agains compiled bundles](https://stackoverflow.com/questions/51799300/run-tests-against-compiled-bundles)
