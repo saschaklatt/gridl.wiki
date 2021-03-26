@@ -9,14 +9,14 @@
     - transformers
         - `swapSubGrids(area1, area2)`
         - `setCells([pos, value], [pos, value], ...)` set multiple cells at once
-        - `setRows([y, row], [y, row], ...)` set multiple cells at once
-        - `setColumns([x, column], [x, column], ...)` set multiple cells at once
-        - `addColumnBlock(x, listOfColumns)`
-        - `addColumnBlockLeft(listOfColumns)`
-        - `addColumnBlockRight(listOfColumns)`
-        - `addRowBlock(y, listOfRows)`
-        - `addRowBlockLeft(listOfRows)`
-        - `addRowBlockRight(listOfRows)`
+        - `setRows({y, row}, {y, row}, ...)` set multiple cells at once
+        - `setColumns({x, column}, {x, column}, ...)` set multiple cells at once
+        - `addColumns(x, listOfColumns)`
+        - `addColumnsLeft(listOfColumns)`
+        - `addColumnsRight(listOfColumns)`
+        - `addRows(y, listOfRows)`
+        - `addRowsLeft(listOfRows)`
+        - `addRowsRight(listOfRows)`
         - `concat(otherGrid)`
     - selectors
         - outline: `selectOutline(subGrid)`
