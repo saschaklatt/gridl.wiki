@@ -8,7 +8,7 @@
         - `lastPosition(grid, searchValue, walk): GridPosition`
     - transformers
         - `swapSubGrids(area1, area2)`
-        - `setCells([pos, value], [pos, value], ...)` set multiple cells at once
+        - `setCells({position, value}, {position, value}, ...)` set multiple cells at once
         - `setRows({y, row}, {y, row}, ...)` set multiple cells at once
         - `setColumns({x, column}, {x, column}, ...)` set multiple cells at once
         - `addColumns(x, listOfColumns)`
