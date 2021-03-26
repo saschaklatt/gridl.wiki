@@ -11,12 +11,12 @@
         - `setCells({position, value}, {position, value}, ...)` set multiple cells at once
         - `setRows({y, row}, {y, row}, ...)` set multiple cells at once
         - `setColumns({x, column}, {x, column}, ...)` set multiple cells at once
-        - `addColumns(x, listOfColumns)`
-        - `addColumnsLeft(listOfColumns)`
-        - `addColumnsRight(listOfColumns)`
-        - `addRows(y, listOfRows)`
-        - `addRowsLeft(listOfRows)`
-        - `addRowsRight(listOfRows)`
+        - `addColumnsAt(x, columns)`
+        - `addColumnsLeft(columns)`
+        - `addColumnsRight(columns)`
+        - `addRowsAt(y, rows)`
+        - `addRowsLeft(rows)`
+        - `addRowsRight(rows)`
         - `concat(otherGrid)`
     - selectors
         - outline: `selectOutline(subGrid)`
