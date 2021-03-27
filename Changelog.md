@@ -1,6 +1,6 @@
 #### v0.11.7
 
-* added new transformer functions
+* added new transformer function
     * `swapCellGroups`
 
 * added new utility functions
