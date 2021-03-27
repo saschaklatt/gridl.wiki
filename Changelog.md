@@ -1,3 +1,15 @@
+#### v0.11.7
+
+* added new transformer functions
+    * `swapCellGroups`
+
+* added new utility functions
+    * `isOutOfArea`
+    * `isWithinArea`
+    * `subtractPositions`
+
+* added new option `includeOutsideValues` to `selectSubGrid` selector
+
 #### v0.11.6
 
 * added new transformer functions
