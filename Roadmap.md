@@ -13,7 +13,6 @@
         - `addColumns(x, columns)`
         - `addColumnsLeft(columns)`
         - `addColumnsRight(columns)`
-        - `addRows(y, rows)`
         - `addRowsLeft(rows)`
         - `addRowsRight(rows)`
         - `concat(otherGrid)`
