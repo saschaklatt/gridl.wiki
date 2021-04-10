@@ -1,3 +1,8 @@
+#### v0.11.8
+
+* added new transformer function
+    * `addRows`
+
 #### v0.11.7
 
 * added new transformer function
