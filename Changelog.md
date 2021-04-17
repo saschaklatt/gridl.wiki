@@ -1,79 +1,121 @@
-#### v0.11.8
+## v0.11.9
 
-* added new transformer function
-    * `addRows`
+2021-04-17
 
-#### v0.11.7
+### Added
+- new transformer function `addColumns`
 
-* added new transformer function
-    * `swapCellGroups`
+### Changed
+- simplified  `addColumn` and `addRow` transformer functions
 
-* added new utility functions
-    * `isOutOfArea`
-    * `isWithinArea`
-    * `subtractPositions`
+## [0.11.8] - 2021-10-04
 
-* added new option `includeOutsideValues` to `selectSubGrid` selector
+### Added
+- new transformer function `addRows`
 
-#### v0.11.6
+## v0.11.7
 
-* added new transformer functions
-    * `shiftColumn`
-    * `shiftRow`
+2021-03-27
 
-#### v0.11.5
+### Added
+- new transformer function `swapCellGroups`
+- new utility functions `isOutOfArea`, `isWithinArea` and `subtractPositions`
+- new option `includeOutsideValues` to `selectSubGrid` selector
 
-* added new search functions
-    * `includes`
-    * `includesWhere`
+## [0.11.6] - 2021-03-21
 
-#### v0.11.4
+### Added
+- new transformer functions `shiftColumn` and `shiftRow`
 
-* added new search functions
-    * `findMax`
-    * `findMin`
+## v0.11.5
 
-#### v0.11.3
+2021-03-20
 
-* added new reducers functions
-    * `everyCell`
-    * `isEmptyGrid`
-    * `noCells`
-    * `someCells`
+### Added
+- added new search functions `includes` and `includesWhere`
 
-#### v0.11.2
+## v0.11.4
 
-* Documentation updates
-* No changes in functionality
+2021-03-20
 
-#### v0.11.1
+### Added
+- new search functions `findMax` and `findMin`
 
-* First usable version of the rewrite (since v0.11.0 was unpublished from npm)
+## v0.11.3
 
-### v0.11.0
+2021-03-13
 
-* Complete rewrite of gridl to provide a functional API
-* New concept of traversing the grid with so called walkers
-* Accompanying documentation website at https://gridl.dev
-* Note: This version was unpublished from npm because I screwed up the publishing process :/ v0.11.1 is the first usable version of the 0.11.x releases
+### Added
+- new reducers functions `everyCell`, `isEmptyGrid`, `noCells` and `someCells`
 
-#### v0.10.3
+## v0.11.2
 
-* new area function
-    * `.area(areaDesc).intersection(areaDesc)` - returns the intersection of two areas as a new area  
+2021-03-07
 
-#### v0.10.2
+### Changed
+- updated documentation, no functional changes
 
-* `.area(areaDesc).data(array2D)` just ignores values that don't fit instead of throwing an error
+## v0.11.1
 
-#### v0.10.1
+2021-03-07
 
-* new area functions
-    * `.area(areaDesc).forEach((val, pos, src) => {...})`
-    * `.area(areaDesc).globalToLocal(globalPosition)`
+- First usable version of the rewrite (since v0.11.0 was unpublished from npm)
 
-### v0.10.0
+## v0.11.0
 
+2021-03-07
+
+### Breaking changes
+- Complete rewrite of gridl to provide a functional API
+- New concept of traversing the grid with so called walkers
+- Accompanying documentation website at https://gridl.dev
+- Note: This version was unpublished from npm because I screwed up the publishing process :/ v0.11.1 is the first usable version of the 0.11.x releases
+
+## v0.10.5
+
+2018-03-24
+
+### Added
+- new functions `area.clone()`, `area.row()` and `area.column()`
+
+## v0.10.4
+
+2018-03-24
+
+### Fixed
+- area intersection bug
+
+### Changed
+- updated documentation
+
+## v0.10.3
+
+2018-03-18
+
+### Added
+- new area function `.area(areaDesc).intersection(areaDesc)` that returns the intersection of two areas as a new area  
+
+## v0.10.2
+
+2018-03-18
+
+### Changed
+- `.area(areaDesc).data(array2D)` just ignores values that don't fit instead of throwing an error
+
+## v0.10.1
+
+2018-03-18
+
+### Added
+- new area functions
+    - `.area(areaDesc).forEach((val, pos, src) => {...})`
+    - `.area(areaDesc).globalToLocal(globalPosition)`
+
+## v0.10.0
+
+2018-03-17
+
+### Breaking changes
 * New area api
     * areas are described by an area description array: `[width = 0, height = 0, x = 0, y = 0, anchorX = 0, anchorY = 0]`
     * areas can be accessed by using `gridl(data).area(areaDescription)` 
@@ -111,7 +153,9 @@
     * removed all functions that were using the internal position
 * allow importing empty data (no rows and no columns)
 
-### v0.9.0
+## v0.9.0
+
+2018-02-26
 
 * Plugin api !!!
     * You can now add custom functions to gridl and mess around with the internal state. Note: all responsibility lies with the plugin creator!
@@ -138,22 +182,33 @@
 * don't throw error when `walk()` outside the grid
 * integrated tutorials into JSDoc
 
-#### v0.8.7
+## v0.8.7
 
-* added reduceArea() and reduceAreaAt() functions
+2018-02-17
 
-#### v0.8.6
+### Added
+- `reduceArea()` and `reduceAreaAt()` functions
 
-* added more predefined adjacence sets
-    * adjacences.ALL_CW
-    * adjacences.ALL_CCW
-    * adjacences.DIAGONAL_CW
-    * adjacences.DIAGONAL_CCW
-    * adjacences.HORIZONTAL_CW
-    * adjacences.HORIZONTAL_CCW
-* made all adjacence and direction constants immutable
+## v0.8.6
 
-#### v0.8.5
+2018-02-17
 
-* implemented reduce() method
-* added a changelog :)
+### Added
+- more predefined adjacence sets
+    - adjacences.ALL_CW
+    - adjacences.ALL_CCW
+    - adjacences.DIAGONAL_CW
+    - adjacences.DIAGONAL_CCW
+    - adjacences.HORIZONTAL_CW
+    - adjacences.HORIZONTAL_CCW
+
+### Changed
+- made all adjacence and direction constants immutable
+
+## v0.8.5
+
+2018-12-02
+
+### Added
+- `reduce()` method
+- a changelog 🥳
