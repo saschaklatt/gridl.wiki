@@ -8,7 +8,9 @@
 ### Changed
 - simplified  `addColumn` and `addRow` transformer functions
 
-## [0.11.8] - 2021-10-04
+## v0.11.8
+
+2021-10-04
 
 ### Added
 - new transformer function `addRows`
@@ -22,7 +24,9 @@
 - new utility functions `isOutOfArea`, `isWithinArea` and `subtractPositions`
 - new option `includeOutsideValues` to `selectSubGrid` selector
 
-## [0.11.6] - 2021-03-21
+## v0.11.6
+
+2021-03-21
 
 ### Added
 - new transformer functions `shiftColumn` and `shiftRow`
