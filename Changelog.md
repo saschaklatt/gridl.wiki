@@ -1,3 +1,13 @@
+## v0.11.10
+
+2021-04-17
+
+### Fixed
+- vulnerability issues with build tools
+
+### Added
+- example docs for `addColumns`
+
 ## v0.11.9
 
 2021-04-17
