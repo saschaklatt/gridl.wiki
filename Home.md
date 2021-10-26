@@ -5,4 +5,3 @@ Welcome to the `gridl` wiki!
 - [Code style](./Code-Style)
 - [Edge cases](./Edge-Cases)
 - [Project structure](./Project-Structure)
-- [Publishing](./Publishing)
