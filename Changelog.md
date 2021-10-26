@@ -1,6 +1,6 @@
 ## v0.11.10
 
-2021-04-17
+2021-10-26
 
 ### Fixed
 - vulnerability issues with build tools
