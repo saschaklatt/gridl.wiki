@@ -1,3 +1,20 @@
+## v0.11.12
+
+2022-02-28
+
+### Fixed
+- wrong homepage url in package.json
+
+## v0.11.11
+
+2022-02-28
+
+### Fixed
+- vulnerability issues with build tools
+
+### Changed
+- links to new domain gridl.js.org
+
 ## v0.11.10
 
 2021-10-26
